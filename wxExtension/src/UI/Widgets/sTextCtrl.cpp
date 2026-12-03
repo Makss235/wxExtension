@@ -26,6 +26,7 @@ sTextCtrl::sTextCtrl(wxWindow* parent, wxWindowID id, const wxString& value,
 
     SetMinSize(wxSize(getMinWidth(), getMinHeight()));
     SetMaxSize(wxSize(getMaxWidth(), getMaxHeight()));
+    SetSize(wxSize(getWidth(), getHeight()));
 
     wxString cursorType = getCursor();
     if (cursorType == "pointer") {
